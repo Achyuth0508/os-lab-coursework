@@ -1,0 +1,30 @@
+# Build outputs
+*.o
+*.out
+a.out
+mc23bt018_lab3/single_core/*_single
+mc23bt018_lab3/two_core/*_two_core
+!mc23bt018_lab3/two_core/*.cpp
+mc23bt018_lab4/simulator
+mc23bt018_lab4/obj/
+mc23bt018_lab5/part1
+mc23bt018_lab5/part2_1
+mc23bt018_lab5/part2_2
+mc23bt018_lab5/part2_3
+mc23bt018_lab5/part3_1_A
+mc23bt018_lab5/part3_1_B
+mc23bt018_lab5/part3_2_A
+mc23bt018_lab5/part3_2_B
+
+# Program outputs
+output_*.ppm
+mc23bt018_lab3/*_single[0-9].txt
+mc23bt018_lab3/*_two_core[0-9].txt
+
+# OS / editor clutter
+*:Zone.Identifier
+*Zone.Identifier
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
